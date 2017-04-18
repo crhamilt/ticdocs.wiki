@@ -1,0 +1,22 @@
+# General
+
+* fork all of Bob's repos into Craig's repo
+* continue migrating documentation from Canvas to this wiki
+
+# Projects
+
+## Leg MR
+
+* complete the Pepper Pilot, review status with Bob
+
+## CENC
+
+* confirm that this project is being handled by Chris Whitlow's group
+
+## Christina/Fadel Support
+
+* review their needs with them
+
+## Other
+
+* What else?
