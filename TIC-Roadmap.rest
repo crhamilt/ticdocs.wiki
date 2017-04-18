@@ -1,22 +1,28 @@
-# General
+General
+-------
 
-* fork all of Bob's repos into Craig's repo
-* continue migrating documentation from Canvas to this wiki
+- fork all of Bob's repos into Craig's repo, meet with Bob to review
+- continue migrating documentation from Canvas to this wiki
+- setup weekly Slack meeting with Kshitij
 
-# Projects
+Projects
+--------
 
-## Leg MR
+*Leg MR*
+======
+- complete the Pepper Pilot, review status with Bob
 
-* complete the Pepper Pilot, review status with Bob
+*CENC*
+====
 
-## CENC
+- confirm that this project is being handled by Chris Whitlow's group
 
-* confirm that this project is being handled by Chris Whitlow's group
+*Christina/Fadel Support*
+=======================
 
-## Christina/Fadel Support
+- review their needs with them
 
-* review their needs with them
+*Other*
+=====
 
-## Other
-
-* What else?
+- What else?
