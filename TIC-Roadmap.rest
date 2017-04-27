@@ -1,9 +1,10 @@
 General
 -------
 
-- fork all of Bob's repos into Craig's repo, meet with Bob to review
-- continue migrating documentation from Canvas to this wiki
+- clone all of Bob's and Craig's repos into theimagingcollective repo
+- continue migrating documentation from Canvas to the ticdocs wiki
 - setup weekly Slack meeting with Kshitij
+
 
 Projects
 --------
@@ -15,7 +16,7 @@ Projects
 *CENC*
 ====
 
-- confirm that this project is being handled by Chris Whitlow's group
+- waiting to hear what PI decides concerning who is going to handle the project
 
 *Christina/Fadel Support*
 =======================
